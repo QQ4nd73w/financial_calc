@@ -1,0 +1,16 @@
+[project]
+name = "financial-calc"
+version = "0.1.0"
+description = "Simple financial calculator with tests"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
